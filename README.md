@@ -1,6 +1,21 @@
-# scigantic-ucsc
+<h1 align="center">scigantic-ucsc</h1>
+
+<p align="center">
+    <a href="https://github.com/Scigantic/scigantic-ucsc/actions/workflows/ci.yml">
+        <img alt="CI" src="https://github.com/Scigantic/scigantic-ucsc/actions/workflows/ci.yml/badge.svg" /></a>
+    <a href="https://pypi.org/project/scigantic-ucsc/">
+        <img alt="PyPI" src="https://img.shields.io/pypi/v/scigantic-ucsc" /></a>
+    <a href="https://pypi.org/project/scigantic-ucsc/">
+        <img alt="PyPI - Python Version" src="https://img.shields.io/pypi/pyversions/scigantic-ucsc" /></a>
+    <a href="https://github.com/Scigantic/scigantic-ucsc/blob/main/LICENSE">
+        <img alt="License" src="https://img.shields.io/github/license/Scigantic/scigantic-ucsc" /></a>
+</p>
 
 Python readers for four kinds of data in UCSC's public S3 bucket (`s3://genome-browser`, us-east-1, anonymous access): per-base conservation scores, hg38 multiz alignment blocks, TOGA gene annotations, and the assembly lists of UCSC's genome hubs. Each function reads only the byte ranges it needs over HTTPS, so no file is downloaded in full.
+
+Browse more open scientific datasets in the [Scigantic catalog](https://scigantic.com).
+
+## Quickstart
 
 ```python
 import scigantic_ucsc as ucsc
