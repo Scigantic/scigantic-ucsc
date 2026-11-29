@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. Versions correspond to PyPI releases.
 
+## 0.3.1 - 2026-11-29
+
+- Added PyPI classifiers and project URLs.
+- README: added a Quickstart heading and a link to the catalog.
+- CI: least-privilege token permissions.
+
 ## 0.3.0 - unreleased
 
 - `multiz447_blocks` and `multiz447_alignment`: slice the Cactus 447-way alignment (447 species, hg38 reference) by position from UCSC's cgl server using its taffy `.tai` index and bgzip range reads. Two variants, `single` (default) and `all`.
